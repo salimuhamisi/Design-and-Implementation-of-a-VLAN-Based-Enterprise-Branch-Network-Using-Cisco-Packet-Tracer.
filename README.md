@@ -1,0 +1,2 @@
+# Design-and-Implementation-of-a-VLAN-Based-Enterprise-Branch-Network-Using-Cisco-Packet-Tracer.
+This project covers the design, configuration, implementation, and testing of an independent branch office network. It includes VLAN configuration, wireless network deployment, IPv4 subnetting, DHCP configuration, trunking, and inter-VLAN routing. The implementation will be limited to the Nakuru branch network and won't include integration with HQ.
