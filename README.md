@@ -115,9 +115,7 @@ A /24 network provides 256 total IP addresses, ranging from 192.168.1.0 to 192.1
 We need to divide the /24 network into at least three subnets.
 
 The formula for calculating the number of subnets is:
-\[
-\text{Number of subnets}=2^n
-\]
+**Number of subnets=2^n**
 
 Where n represents the number of bits borrowed from the host portion.
 
@@ -469,12 +467,14 @@ To connect a smartphone to its departmental Wi-Fi network:
 3. Select Wireless0.
 4. Enter the appropriate SSID and WPA2-PSK password.
 Use the following wireless credentials:
+
 </>
 | Department | SSID | Password |
 |------------|------|----------|
 | IT | ICT-Wifi | ICT@1234 |
 | Sales | Sales-Wifi | Sales@1234 |
 | Customer Service | CustomerS-Wifi | CustomerS@1234 |
+
 ![](images/ip%20addresses/phone/1.PNG)
 
 ![](images/ip%20addresses/phone/2.PNG)
